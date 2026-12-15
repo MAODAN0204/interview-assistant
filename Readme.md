@@ -25,7 +25,6 @@
 | `requirements.txt` | Python 相依套件清單 |
 | `start_assistant_silent.vbs` | 無視窗背景啟動腳本（呼叫 `.venv\Scripts\pythonw.exe`） |
 | `run_debug.bat` | 除錯啟動腳本（將終端機輸出與錯誤記錄至 `run.log`） |
-| `uptogit.ps1` | PowerShell Git 更新與推送輔助腳本 |
 | `.gitignore` | 排除 `.venv/`、`gemini_key.bin` 與暫存記錄檔 |
 
 ## 部署與安裝步驟
@@ -40,6 +39,7 @@ python -m venv .venv
 .\.venv\Scripts\activate.bat
 pip install --upgrade pip
 pip install -r requirements.txt
+<<<<<<< HEAD
 
 ```
 
@@ -106,4 +106,5 @@ python encrypt_key.py
    git commit -m "docs: add deployment and usage guide in README.md"
    git push
 
-```
+
+
