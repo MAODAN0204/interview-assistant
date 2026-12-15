@@ -1,0 +1,19 @@
+# 金鑰密文與敏感設定（嚴禁上傳）
+*.bin
+gemini_key.bin
+.env
+
+# 虛擬環境與執行記錄
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+run.log
+error.log
+
+# 系統與編輯器暫存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
