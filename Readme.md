@@ -20,7 +20,6 @@
 | `requirements.txt` | Python 相依套件清單 |
 | `start_assistant_silent.vbs` | 無視窗背景啟動腳本（呼叫 `.venv\Scripts\pythonw.exe`） |
 | `run_debug.bat` | 除錯啟動腳本（將終端機輸出與錯誤記錄至 `run.log`） |
-| `uptogit.ps1` | PowerShell Git 更新與推送輔助腳本 |
 | `.gitignore` | 排除 `.venv/`、`gemini_key.bin` 與暫存記錄檔 |
 
 ## 部署與安裝步驟
